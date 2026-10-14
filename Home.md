@@ -4,7 +4,7 @@ Este proyecto implementa un sistema modular para gestionar usuarios, entrenadore
 Esta desarrollado en C# usando principios SOLID.
 
 **Contenido de esta documentación**
-1. [Análisis del problema]()
+1. [Análisis del problema](https://github.com/gaby651/A1_A2_A3_A4_TP_P2/wiki/1_Analisis-del-problema)
 2. [Requerimientos]()
 3. [Modelado UML]()
 4. [Diseño de subsistemas]()
